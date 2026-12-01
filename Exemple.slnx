@@ -1,0 +1,8 @@
+<Solution>
+  <Project Path="ConsoleApp/ConsoleApp.csproj" Id="73763432-74e5-4531-a3c8-79afff8083ee" />
+  <Project Path="Exemple/Exemple.sqlproj" Id="4f451259-8941-4bab-b191-0cb9001e791f">
+    <Build />
+    <Deploy />
+  </Project>
+  <Project Path="Tools.Database/Tools.Database.csproj" Id="e20dbeb6-9505-4c83-b75c-ba9f2ae88da9" />
+</Solution>
